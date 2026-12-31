@@ -1,6 +1,6 @@
 # wlkjcloud BBRv3 内核
 
-Linux 7.3.11（最新 stable）+ Google BBRv3，签名 `-wlkjcloud-bbrv3`。配置基于官方/Joey 完整配置，只改签名与 BBRv3 默认，模块形态保留（NAT/Docker 可用），已在 amd64 与 arm64 共八台 VPS 实测。
+Linux 7.3.11（最新 stable）+ Google BBRv3，签名 `-wlkjcloud-bbrv3`。配置基于官方完整配置，只改签名与 BBRv3 默认，模块形态保留（NAT/Docker 可用），已在 amd64 与 arm64 共八台 VPS 实测。
 
 ## 支持系统
 
